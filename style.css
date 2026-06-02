@@ -1,0 +1,238 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* Body */
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #fff7cc,
+        #ffd500,
+        #ffffff,
+        #ffe45e
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientBG 8s ease infinite;
+
+}
+
+/* Animated Background */
+
+@keyframes gradientBG{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* Main Container */
+
+.container{
+
+    width:400px;
+
+    background:#ffffff;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+/* Heading */
+
+h1{
+
+    color:#001f5c;
+
+    margin-bottom:25px;
+
+}
+
+/* Search Box */
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+/* Input */
+
+.search-box input{
+
+    width:75%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#f5f5f5;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+/* Button */
+
+.search-box button{
+
+    width:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#001f5c;
+
+    color:#ffffff;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+/* Button Hover */
+
+.search-box button:hover{
+
+    background:#ffd500;
+
+    color:#001f5c;
+
+}
+
+/* Weather Icon */
+
+.weather-box img{
+
+    width:120px;
+
+    margin-bottom:10px;
+
+}
+
+/* Temperature */
+
+#temperature{
+
+    font-size:55px;
+
+    color:#001f5c;
+
+}
+
+/* City */
+
+#cityName{
+
+    color:#001f5c;
+
+    margin:10px 0;
+
+}
+
+/* Description */
+
+#description{
+
+    color:#555;
+
+    margin-bottom:20px;
+
+    text-transform:capitalize;
+
+}
+
+/* Details */
+
+.details{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:20px;
+
+}
+
+/* Detail Box */
+
+.detail-box{
+
+    background:#f5f5f5;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    width:48%;
+
+}
+
+/* Icons */
+
+.detail-box i{
+
+    font-size:24px;
+
+    color:#001f5c;
+
+    margin-bottom:10px;
+
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+    .container{
+
+        width:90%;
+
+    }
+
+}

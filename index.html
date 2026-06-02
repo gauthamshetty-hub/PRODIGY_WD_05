@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <!-- CSS File -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Weather App</h1>
+
+        <!-- Search Box -->
+
+        <div class="search-box">
+
+            <input type="text"
+            id="cityInput"
+            placeholder="Enter city name">
+
+            <button id="searchBtn">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+        </div>
+
+        <!-- Weather Info -->
+
+        <div class="weather-box">
+
+            <img id="weatherIcon" src="" alt="Weather Icon">
+
+            <h2 id="temperature">--°C</h2>
+
+            <h3 id="cityName">City Name</h3>
+
+            <p id="description">Weather Description</p>
+
+            <!-- Details -->
+
+            <div class="details">
+
+                <div class="detail-box">
+
+                    <i class="fa-solid fa-water"></i>
+
+                    <p id="humidity">Humidity: --%</p>
+
+                </div>
+
+                <div class="detail-box">
+
+                    <i class="fa-solid fa-wind"></i>
+
+                    <p id="wind">Wind: -- km/h</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
